@@ -608,3 +608,34 @@ Si bien el problema de las contrataciones con situaciones irregulares esta bien 
 
 2. **Diseño de Políticas**
 Al identificar las características de los proveedores irregulares y delimitar el marco del problema, permitirá contar con los elementos necesarios apara poder definir  cambios en las políticas públicas y tomar acciones de forma proactiva.
+
+
+## RBS y AMEF
+
+### Risk Breakdown Structure (RBS)
+
+| **Nivel 1** | **Nivel 2** | **Nivel 3** |
+| :- | :- | :- |
+| Tiempo | Retrasos | Dado el tiempo de entrega acordado en la materia se espera que el proyecto se entregue en el tiempo establecido. |
+| Tiempo | Cambios | Requerimientos que no estaban contemplados en el alcance del proyecto. |
+| Costo | Costo | El costo del proyecto se encuentra dentro del presupuesto establecido. |
+| Costo | Errores | Errores en el desarrollo del proyecto que generen costos adicionales. |
+| Gente | Dominio del equipo | El equipo cuenta con el conocimiento necesario para realizar el proyecto. |
+| Gente | Cambios en el equipo | Cambios en el equipo que afecten el desarrollo del proyecto. |
+| Entregables | Calidad | La calidad de los entregables se encuentra dentro de los estándares establecidos. |
+| Entregables | Necesidades de los usuarios | Los entregables satisfacen las necesidades de los usuarios. |
+| Entregables | Cambios en los requerimientos | Cambios en los requerimientos que afecten el desarrollo del proyecto. |
+| Calidad | Bajo desempeño | El desempeño del equipo se encuentra dentro de los estándares establecidos. |
+| Datos | Datos | Los datos utilizados en el proyecto son los correctos. |
+| Datos | Cambios en los datos | Cambios en los datos que afecten el desarrollo del proyecto. |
+
+### Failure Mode and Effects Analysis (FMEA)
+
+| **Factor de riesgo** | **Modo potencial de falla** | **Potenciales efectos de la falla** | **Severidad** | **Causa potencial** | **Ocurrencia** | **Controles de proceso** | **Detección** | **Índice de probabilidad de riesgo** | **Acciones recomendadas** | **Responsables** |
+| :- | :- | :- | :- | :- | :- | :- | :- | :- | :- | :- |
+| Dado el tiempo de entrega acordado en la materia se espera que el proyecto se entregue en el tiempo establecido. | Los retrasos afectan el acceso al perfil de proveedores irregulares. | Falta de credibilidad en la información. | 4 | Incorrecta planificación del proyecto. | 7 | Realizar acuerdos de nivel de servicio y aplicar metodologías ágiles. | 6 | 168 | Realizar seguimiento de los acuerdos de nivel de servicio. | Equipo de desarrollo. |
+| Requerimientos que no estaban contemplados en el alcance del proyecto. | No contemplar los requerimientos necesarios eficientemente resta oportunidad a la generación de señales de alerta y políticas públicas. | Incumplimiento en la generación de valor para los stakeholders. | 8 | Falta de comunicación con los stakeholders. | 8 | Realizar reuniones de seguimiento con los stakeholders y evaluación de requerimientos. | 5 | 320 | Realizar reuniones de seguimiento con los stakeholders y evaluación de requerimientos. | Equipo de desarrollo. |
+| El costo del proyecto se encuentra dentro del presupuesto establecido. | Incapacidad de cumplir con los objetivos por falta de recursos. | Incumplimiento en la generación de valor para los stakeholders y falla del proyecto. | 10 | Falta de recursos. | 6 | Realizar seguimiento de los recursos asignados. | 8 | 480 | Realizar seguimiento de los recursos asignados. | Equipo de desarrollo. |
+| Errores en el desarrollo del proyecto que generen costos adicionales. | Requerimientos incumplidos por agotamiento de recursos. | Requerimientos insatisfechos o incompletos, tableros del control imprecisos y falla del proyecto. | 9 | Errores recurrentes en el desarrollo del proyecto. | 7 | Realizar seguimiento de los recursos asignados, evaluar y mitigar riesgos operacionales. | 6 | 378 | Realizar seguimiento de los recursos asignados, evaluar y mitigar riesgos operacionales. | Equipo de desarrollo. |
+| El equipo cuenta con el conocimiento necesario para realizar el proyecto. | Falta de conocimiento en el equipo para realizar el proyecto derivando en errores, tiempo de entrega y costos adicionales. | Incumplimiento en la generación de valor para los stakeholders y falla del proyecto. | 9 | Incorrecta capacitación y selección del equipo. | 6 | Filtros adecuados en la selección del equipo y capacitación. | 9 | 486 | Filtros adecuados en la selección del equipo y capacitación. | Equipo de desarrollo. |
+
